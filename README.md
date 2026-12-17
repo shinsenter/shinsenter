@@ -48,7 +48,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 - [[6.x] Run Watch updates every hour](https://github.com/shinsenter/php/pull/488) on [shinsenter/php](https://github.com/shinsenter/php) (2 weeks ago)
 - [[6.x] Skip app builds below the base app minimum PHP, add the rector utility](https://github.com/shinsenter/php/pull/487) on [shinsenter/php](https://github.com/shinsenter/php) (2 weeks ago)
-- [[6.x] Fix php8 alias and digest download logging, shorten docs](https://github.com/shinsenter/php/pull/486) on [shinsenter/php](https://github.com/shinsenter/php) (2 weeks ago)
+- [[6.x] Fix php8 alias and digest download logging, shorten docs](https://github.com/shinsenter/php/pull/486) on [shinsenter/php](https://github.com/shinsenter/php) (3 weeks ago)
 - [[6.x] Backport the CVE fixes to PHP 7.0 to 7.2 and fix the build](https://github.com/shinsenter/php/pull/485) on [shinsenter/php](https://github.com/shinsenter/php) (3 weeks ago)
 - [[6.x] Keep Apache tools and publish digests by exact artifact name](https://github.com/shinsenter/php/pull/482) on [shinsenter/php](https://github.com/shinsenter/php) (3 weeks ago)
 
@@ -56,8 +56,8 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### ⭐️ Recent stars
 
-- [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) - The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150&#43; practice questions and an Ask Claude button on everything. (today)
-- [andrewyng/openworker](https://github.com/andrewyng/openworker) (5 days ago)
+- [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) - The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150&#43; practice questions and an Ask Claude button on everything. (1 day ago)
+- [andrewyng/openworker](https://github.com/andrewyng/openworker) (6 days ago)
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers  (1 week ago)
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (2 weeks ago)
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) - Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 (3 weeks ago)
