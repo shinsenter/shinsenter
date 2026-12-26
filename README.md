@@ -59,7 +59,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 - [anthropics/skills](https://github.com/anthropics/skills) - Public repository for Agent Skills (2 days ago)
 - [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) - The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150&#43; practice questions and an Ask Claude button on everything. (1 week ago)
 - [andrewyng/openworker](https://github.com/andrewyng/openworker) (2 weeks ago)
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers (2 weeks ago)
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing. (2 weeks ago)
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (3 weeks ago)
 
 ---
