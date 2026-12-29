@@ -18,8 +18,8 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### 🍊 What I'm currently working on
 
-- [shinsenter/php](https://github.com/shinsenter/php) - Lightweight production-ready Docker images for PHP 5.6 to 8.6 (RC) on Debian and Alpine,  designed for easy customization and simple extension management. No image rebuild required. (4 days ago)
-- [shinsenter/muken](https://github.com/shinsenter/muken) - Put your Docker app on a server you own, with no gap between releases. (1 month ago)
+- [shinsenter/muken](https://github.com/shinsenter/muken) - Put your Docker app on a server you own, with no gap between releases. (today)
+- [shinsenter/php](https://github.com/shinsenter/php) - Production-ready PHP. Pull, code, ship - no Dockerfile homework. Images for PHP 5.6 to 8.6, Debian and Alpine. (4 days ago)
 - [shinsenter/docker-squash](https://github.com/shinsenter/docker-squash) - A single shell script that squashes Docker image layers into a single layer, reducing storage space and improving runtime performance by decreasing mount points. (1 month ago)
 
 ---
@@ -29,7 +29,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 - [shinsenter/muken](https://github.com/shinsenter/muken) - Put your Docker app on a server you own, with no gap between releases.
 - [shinsenter/docker-squash](https://github.com/shinsenter/docker-squash) - A single shell script that squashes Docker image layers into a single layer, reducing storage space and improving runtime performance by decreasing mount points.
 - [shinsenter/play](https://github.com/shinsenter/play) - My playground with code.
-- [shinsenter/php](https://github.com/shinsenter/php) - Lightweight production-ready Docker images for PHP 5.6 to 8.6 (RC) on Debian and Alpine,  designed for easy customization and simple extension management. No image rebuild required.
+- [shinsenter/php](https://github.com/shinsenter/php) - Production-ready PHP. Pull, code, ship - no Dockerfile homework. Images for PHP 5.6 to 8.6, Debian and Alpine.
 - [shinsenter/docker-imgproxy](https://github.com/shinsenter/docker-imgproxy) - 🌐 An ultra fast, production-grade on-the-fly image processing web server. Designed for high throughput with Nginx caching. Powered by imgproxy.
 - [shinsenter/defer-laravel](https://github.com/shinsenter/defer-laravel) - 🚀 A Laravel package that focuses on minimizing payload size of HTML document and optimizing processing on the browser when rendering the web page.
 - [shinsenter/defer-wordpress](https://github.com/shinsenter/defer-wordpress) - 🔌A Wordpress plugin integrating my beloved &#34;defer.js&#34; library into your websites. Hope you guys like it.
@@ -40,17 +40,16 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### 🍊 Latest releases I've contributed to
 
-- [shinsenter/php](https://github.com/shinsenter/php) ([6.3.0](https://github.com/shinsenter/php/releases/tag/6.3.0), 1 month ago) - Lightweight production-ready Docker images for PHP 5.6 to 8.6 (RC) on Debian and Alpine,  designed for easy customization and simple extension management. No image rebuild required.
 
 ---
 
 #### 🍊 Latest PRs I published
 
+- [release: 7.0.0 - hardened images and PHP 8.6 as latest](https://github.com/shinsenter/php/pull/493) on [shinsenter/php](https://github.com/shinsenter/php) (today)
 - [[6.x] Retry the Magento nginx config download](https://github.com/shinsenter/php/pull/492) on [shinsenter/php](https://github.com/shinsenter/php) (4 days ago)
 - [[6.x] Use WP-CLI 2.9.0 on PHP older than 7.2.24](https://github.com/shinsenter/php/pull/491) on [shinsenter/php](https://github.com/shinsenter/php) (1 week ago)
 - [[6.x] Run Watch updates every hour](https://github.com/shinsenter/php/pull/488) on [shinsenter/php](https://github.com/shinsenter/php) (3 weeks ago)
 - [[6.x] Skip app builds below the base app minimum PHP, add the rector utility](https://github.com/shinsenter/php/pull/487) on [shinsenter/php](https://github.com/shinsenter/php) (1 month ago)
-- [[6.x] Fix php8 alias and digest download logging, shorten docs](https://github.com/shinsenter/php/pull/486) on [shinsenter/php](https://github.com/shinsenter/php) (1 month ago)
 
 ---
 
