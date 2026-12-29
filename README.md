@@ -18,7 +18,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### 🍊 What I'm currently working on
 
-- [shinsenter/php](https://github.com/shinsenter/php) - Lightweight production-ready Docker images for PHP 5.6 to 8.6 (RC) on Debian and Alpine,  designed for easy customization and simple extension management. No image rebuild required. (3 days ago)
+- [shinsenter/php](https://github.com/shinsenter/php) - Lightweight production-ready Docker images for PHP 5.6 to 8.6 (RC) on Debian and Alpine,  designed for easy customization and simple extension management. No image rebuild required. (4 days ago)
 - [shinsenter/muken](https://github.com/shinsenter/muken) - Put your Docker app on a server you own, with no gap between releases. (1 month ago)
 - [shinsenter/docker-squash](https://github.com/shinsenter/docker-squash) - A single shell script that squashes Docker image layers into a single layer, reducing storage space and improving runtime performance by decreasing mount points. (1 month ago)
 
@@ -46,7 +46,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### 🍊 Latest PRs I published
 
-- [[6.x] Retry the Magento nginx config download](https://github.com/shinsenter/php/pull/492) on [shinsenter/php](https://github.com/shinsenter/php) (3 days ago)
+- [[6.x] Retry the Magento nginx config download](https://github.com/shinsenter/php/pull/492) on [shinsenter/php](https://github.com/shinsenter/php) (4 days ago)
 - [[6.x] Use WP-CLI 2.9.0 on PHP older than 7.2.24](https://github.com/shinsenter/php/pull/491) on [shinsenter/php](https://github.com/shinsenter/php) (1 week ago)
 - [[6.x] Run Watch updates every hour](https://github.com/shinsenter/php/pull/488) on [shinsenter/php](https://github.com/shinsenter/php) (3 weeks ago)
 - [[6.x] Skip app builds below the base app minimum PHP, add the rector utility](https://github.com/shinsenter/php/pull/487) on [shinsenter/php](https://github.com/shinsenter/php) (1 month ago)
@@ -56,10 +56,10 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### ⭐️ Recent stars
 
-- [anthropics/skills](https://github.com/anthropics/skills) - Public repository for Agent Skills (4 days ago)
+- [anthropics/skills](https://github.com/anthropics/skills) - Public repository for Agent Skills (5 days ago)
 - [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) - The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150&#43; practice questions and an Ask Claude button on everything. (1 week ago)
 - [andrewyng/openworker](https://github.com/andrewyng/openworker) (2 weeks ago)
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing. (3 weeks ago)
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux. (3 weeks ago)
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (3 weeks ago)
 
 ---
