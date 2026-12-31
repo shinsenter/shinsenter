@@ -58,7 +58,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 - [anthropics/skills](https://github.com/anthropics/skills) - Public repository for Agent Skills (1 week ago)
 - [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) - The complete free guide to every Claude certification and badge: 5 exams, 10 badges, 30 free courses, 150&#43; practice questions and an Ask Claude button on everything. (2 weeks ago)
 - [andrewyng/openworker](https://github.com/andrewyng/openworker) (2 weeks ago)
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux. (3 weeks ago)
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux. (3 weeks ago)
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (4 weeks ago)
 
 ---
