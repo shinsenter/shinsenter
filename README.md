@@ -40,16 +40,17 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### 🍊 Latest releases I've contributed to
 
+- [shinsenter/php](https://github.com/shinsenter/php) ([7.0.0](https://github.com/shinsenter/php/releases/tag/7.0.0), today) - Production-ready PHP. Pull, code, ship - no Dockerfile homework. Images for PHP 5.6 to 8.6, Debian and Alpine.
 
 ---
 
 #### 🍊 Latest PRs I published
 
-- [[7.x] Fix PHP settings, Nginx hang and Composer first boot](https://github.com/shinsenter/php/pull/496) on [shinsenter/php](https://github.com/shinsenter/php) (today)
+- [[7.x] Stop on wrong configs, follow PHP_LISTEN, share app image layers](https://github.com/shinsenter/php/pull/500) on [shinsenter/php](https://github.com/shinsenter/php) (today)
+- [[7.x] Drop the APP_RUNNING_IN_CONSOLE default from RoadRunner](https://github.com/shinsenter/php/pull/499) on [shinsenter/php](https://github.com/shinsenter/php) (today)
+- [[7.x] Fix PHP settings, Nginx hang, Composer first boot and non-root starts](https://github.com/shinsenter/php/pull/496) on [shinsenter/php](https://github.com/shinsenter/php) (today)
 - [[7.x] Release 7.0.0: hardened images and PHP 8.6 as latest](https://github.com/shinsenter/php/pull/493) on [shinsenter/php](https://github.com/shinsenter/php) (3 days ago)
 - [[6.x] Retry the Magento nginx config download](https://github.com/shinsenter/php/pull/492) on [shinsenter/php](https://github.com/shinsenter/php) (1 week ago)
-- [[6.x] Use WP-CLI 2.9.0 on PHP older than 7.2.24](https://github.com/shinsenter/php/pull/491) on [shinsenter/php](https://github.com/shinsenter/php) (2 weeks ago)
-- [[6.x] Run Watch updates every hour](https://github.com/shinsenter/php/pull/488) on [shinsenter/php](https://github.com/shinsenter/php) (1 month ago)
 
 ---
 
