@@ -1,22 +1,34 @@
 name: Update README
 on:
   push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
   schedule:
     - cron: "0 */1 * * *"
+
+permissions:
+  contents: write
+
 jobs:
   markscribe:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@master
-      - uses: muesli/readme-scribe@master
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - name: Render README
         env:
           GITHUB_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
-        with:
-          template: ".github/README.md.tpl"
-          writeTo: "README.md"
-      - uses: stefanzweifel/git-auto-commit-action@v5
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: go run github.com/muesli/markscribe@d838b6e71dc673e8a3ef248b0e75fbd44ce8cc4c -write README.md .github/README.md.tpl
+      - name: Preview
+        if: github.event_name == 'pull_request'
+        run: tee -a "$GITHUB_STEP_SUMMARY" < README.md
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        if: github.event_name != 'pull_request'
         with:
           commit_message: "chore: update README.md"
           branch: main
