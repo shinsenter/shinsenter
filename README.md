@@ -19,7 +19,7 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 #### 🍊 What I'm currently working on
 
 - [shinsenter/php](https://github.com/shinsenter/php) - Production-ready PHP. Pull, code, ship - no Dockerfile homework. Images for PHP 5.6 to 8.6, Debian and Alpine. (today)
-- [shinsenter/muken](https://github.com/shinsenter/muken) - Put your Docker app on a server you own, with no gap between releases. (2 days ago)
+- [shinsenter/muken](https://github.com/shinsenter/muken) - Put your Docker app on a server you own, with no gap between releases. (3 days ago)
 - [shinsenter/docker-squash](https://github.com/shinsenter/docker-squash) - A single shell script that squashes Docker image layers into a single layer, reducing storage space and improving runtime performance by decreasing mount points. (1 month ago)
 
 ---
@@ -40,17 +40,17 @@ Currently, I'm living in Japan 🇯🇵 and enjoying the local culture in my fre
 
 #### 🍊 Latest releases I've contributed to
 
-- [shinsenter/php](https://github.com/shinsenter/php) ([7.0.0](https://github.com/shinsenter/php/releases/tag/7.0.0), today) - Production-ready PHP. Pull, code, ship - no Dockerfile homework. Images for PHP 5.6 to 8.6, Debian and Alpine.
+- [shinsenter/php](https://github.com/shinsenter/php) ([7.0.0](https://github.com/shinsenter/php/releases/tag/7.0.0), 1 day ago) - Production-ready PHP. Pull, code, ship - no Dockerfile homework. Images for PHP 5.6 to 8.6, Debian and Alpine.
 
 ---
 
 #### 🍊 Latest PRs I published
 
-- [[7.x] Stop on wrong configs, follow PHP_LISTEN, share app image layers](https://github.com/shinsenter/php/pull/500) on [shinsenter/php](https://github.com/shinsenter/php) (today)
-- [[7.x] Drop the APP_RUNNING_IN_CONSOLE default from RoadRunner](https://github.com/shinsenter/php/pull/499) on [shinsenter/php](https://github.com/shinsenter/php) (today)
-- [[7.x] Fix PHP settings, Nginx hang, Composer first boot and non-root starts](https://github.com/shinsenter/php/pull/496) on [shinsenter/php](https://github.com/shinsenter/php) (today)
-- [[7.x] Release 7.0.0: hardened images and PHP 8.6 as latest](https://github.com/shinsenter/php/pull/493) on [shinsenter/php](https://github.com/shinsenter/php) (3 days ago)
-- [[6.x] Retry the Magento nginx config download](https://github.com/shinsenter/php/pull/492) on [shinsenter/php](https://github.com/shinsenter/php) (1 week ago)
+- [[7.x] Use PHP 8.6 in examples and drop README comparisons](https://github.com/shinsenter/php/pull/502) on [shinsenter/php](https://github.com/shinsenter/php) (today)
+- [fix: shorten the Build all form so the Run button fits on a phone](https://github.com/shinsenter/php/pull/501) on [shinsenter/php](https://github.com/shinsenter/php) (today)
+- [[7.x] Stop on wrong configs, follow PHP_LISTEN, share app image layers](https://github.com/shinsenter/php/pull/500) on [shinsenter/php](https://github.com/shinsenter/php) (1 day ago)
+- [[7.x] Drop the APP_RUNNING_IN_CONSOLE default from RoadRunner](https://github.com/shinsenter/php/pull/499) on [shinsenter/php](https://github.com/shinsenter/php) (1 day ago)
+- [[7.x] Fix PHP settings, Nginx hang, Composer first boot and non-root starts](https://github.com/shinsenter/php/pull/496) on [shinsenter/php](https://github.com/shinsenter/php) (1 day ago)
 
 ---
 
